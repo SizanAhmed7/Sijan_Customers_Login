@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Copenhagen steakhouse.Tests/Copenhagen steakhouse.Tests.csproj" Id="639d2580-5e92-4b2c-a3f3-e4795971ad3a" />
+  <Project Path="../CopenhagenStakehouse.MiddleLayer/CopenhagenStakehouse.MiddleLayer.csproj" Id="7547d809-494c-4c45-9662-5b2d23d30186" />
+  <Project Path="Copenhagen steakhouse CL.csproj" Id="fc3585f8-e2aa-486f-a36f-d6a6c42b1bc7" />
+</Solution>
